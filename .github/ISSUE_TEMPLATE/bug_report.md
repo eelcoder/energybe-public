@@ -21,9 +21,9 @@ What you expected to happen instead.
 ## App context
 | Field | Value |
 |---|---|
-| EnergyBe version | e.g. 1.2.0 (check App Store or Settings → About) |
-| iOS version | e.g. 18.3.1 |
-| Device | e.g. iPhone 15 Pro |
+| EnergyBe version | e.g. 1.2.0 (check the App Store or Google Play) |
+| iOS or Android version | e.g. iOS 18.3.1 or Android 16 |
+| Device | e.g. iPhone 15 Pro or Pixel 8 |
 | Account type | Fluvius account / Demo mode |
 | Energy type | Electricity / Gas / Both |
 | Screen | Home / Charts / Compare / Profile / Meter detail / Login / … |
@@ -37,4 +37,4 @@ Does the bug affect how numbers are displayed, or is it a crash / layout / navig
 If applicable, attach screenshots or a short screen recording. You can drag files directly into this text box on GitHub.
 
 ## Additional context
-Add any other context here — for example, whether the bug is reproducible every time or intermittent, whether it appeared after an iOS or app update, or whether restarting the app changes anything.
+Add any other context here — for example, whether the bug is reproducible every time or intermittent, whether it appeared after a system or app update, or whether restarting the app changes anything.

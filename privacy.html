@@ -98,14 +98,14 @@ code {
   <span class="badge" data-i18n="badge">No tracking · No ads · No backend</span>
 
   <h2 data-i18n="whatIsTitle">What EnergyBe is</h2>
-  <p data-i18n-html="whatIsText">EnergyBe is a free, non-commercial app for iPhone and iPad that shows Belgian households their electricity and gas usage from their Fluvius digital meter. It is a personal project of an independent developer, without subscriptions or advertising. EnergyBe has no server: your usage data goes straight from Fluvius to your phone and stays there.</p>
+  <p data-i18n-html="whatIsText">EnergyBe is a free, non-commercial app for iPhone, iPad and Android that shows Belgian households their electricity and gas usage from their Fluvius digital meter. It is a personal project of an independent developer, without subscriptions or advertising. EnergyBe has no server: your usage data goes straight from Fluvius to your phone and stays there.</p>
 
   <h2 data-i18n="dataStoredTitle">Data stored on your device</h2>
   <ul>
-    <li data-i18n-html="dataItem1"><strong>Sign-in details</strong> — your Fluvius email address and password are sent only to <code>login.fluvius.be</code>, over an encrypted connection (HTTPS). Both are kept in the iOS Keychain, so the app can sign in again.</li>
-    <li data-i18n-html="dataItem2"><strong>Meter details</strong> — EAN codes, serial numbers, type and status of your meters, and their address. They are used to load your usage, to look up the weather and to compare you with your municipality. They are kept in the iOS Keychain.</li>
+    <li data-i18n-html="dataItem1"><strong>Sign-in details</strong> — your Fluvius email address and password are sent only to <code>login.fluvius.be</code>, over an encrypted connection (HTTPS). On iPhone, both are kept in the iOS Keychain, so the app can sign in again. On Android, your password is never saved: only your email address and the sign-in keys from Fluvius are kept, and those keys are encrypted with the Android Keystore.</li>
+    <li data-i18n-html="dataItem2"><strong>Meter details</strong> — EAN codes, serial numbers, type and status of your meters, and their address. They are used to load your usage, to look up the weather and to compare you with your municipality. On iPhone they are kept in the iOS Keychain, on Android in storage that only EnergyBe can read.</li>
     <li data-i18n-html="dataItem3"><strong>Energy usage</strong> — the readings from Fluvius, kept so the app and its widgets open quickly. They are never sent anywhere.</li>
-    <li data-i18n-html="dataItem4"><strong>Settings</strong> — your energy rates, notifications, and Face ID or Touch ID. EnergyBe never sees your fingerprint or face: your phone does that check.</li>
+    <li data-i18n-html="dataItem4"><strong>Settings</strong> — your energy rates, notifications, and Face ID, Touch ID or App Lock. EnergyBe never sees your fingerprint or face: your phone does that check.</li>
   </ul>
 
   <h2 data-i18n="doesNotTitle">What EnergyBe does not do</h2>
@@ -129,7 +129,7 @@ code {
   <p data-i18n="diagnosticsText">In Profile you can export diagnostics: technical information without your name, address or full EAN codes. It is only sent if you share it yourself. If you email us, we use your message only to answer you.</p>
 
   <h2 data-i18n="deleteTitle">How long data is kept, and how to delete it</h2>
-  <p data-i18n-html="deleteText">Your data stays on your phone until you remove it. Open EnergyBe → Profile → <strong>Delete Account &amp; Data</strong> to delete your sign-in details, meter details, saved usage, rates and settings from your phone. Your Fluvius account itself is not changed. If you sign out with Face ID or Touch ID switched on, your sign-in details stay in the Keychain so you can sign in again without your password. Nothing is stored on a server of ours, so there is nothing to delete there.</p>
+  <p data-i18n-html="deleteText">Your data stays on your phone until you remove it. Open EnergyBe → Profile → <strong>Delete Account &amp; Data</strong> to delete your sign-in details, meter details, saved usage, rates and settings from your phone. Your Fluvius account itself is not changed. If you sign out on iPhone with Face ID or Touch ID switched on, your sign-in details stay in the Keychain so you can sign in again without your password. Nothing is stored on a server of ours, so there is nothing to delete there.</p>
 
   <hr>
 
@@ -152,12 +152,12 @@ const i18n = {
     subtitle: `Privacy Policy · Last updated 30 December 2026`,
     badge: "No tracking · No ads · No backend",
     whatIsTitle: "What EnergyBe is",
-    whatIsText: `EnergyBe is a free, non-commercial app for iPhone and iPad that shows Belgian households their electricity and gas usage from their Fluvius digital meter. It is a personal project of an independent developer, without subscriptions or advertising. EnergyBe has no server: your usage data goes straight from Fluvius to your phone and stays there.`,
+    whatIsText: `EnergyBe is a free, non-commercial app for iPhone, iPad and Android that shows Belgian households their electricity and gas usage from their Fluvius digital meter. It is a personal project of an independent developer, without subscriptions or advertising. EnergyBe has no server: your usage data goes straight from Fluvius to your phone and stays there.`,
     dataStoredTitle: "Data stored on your device",
-    dataItem1: `<strong>Sign-in details</strong> — your Fluvius email address and password are sent only to <code>login.fluvius.be</code>, over an encrypted connection (HTTPS). Both are kept in the iOS Keychain, so the app can sign in again.`,
-    dataItem2: `<strong>Meter details</strong> — EAN codes, serial numbers, type and status of your meters, and their address. They are used to load your usage, to look up the weather and to compare you with your municipality. They are kept in the iOS Keychain.`,
+    dataItem1: `<strong>Sign-in details</strong> — your Fluvius email address and password are sent only to <code>login.fluvius.be</code>, over an encrypted connection (HTTPS). On iPhone, both are kept in the iOS Keychain, so the app can sign in again. On Android, your password is never saved: only your email address and the sign-in keys from Fluvius are kept, and those keys are encrypted with the Android Keystore.`,
+    dataItem2: `<strong>Meter details</strong> — EAN codes, serial numbers, type and status of your meters, and their address. They are used to load your usage, to look up the weather and to compare you with your municipality. On iPhone they are kept in the iOS Keychain, on Android in storage that only EnergyBe can read.`,
     dataItem3: `<strong>Energy usage</strong> — the readings from Fluvius, kept so the app and its widgets open quickly. They are never sent anywhere.`,
-    dataItem4: `<strong>Settings</strong> — your energy rates, notifications, and Face ID or Touch ID. EnergyBe never sees your fingerprint or face: your phone does that check.`,
+    dataItem4: `<strong>Settings</strong> — your energy rates, notifications, and Face ID, Touch ID or App Lock. EnergyBe never sees your fingerprint or face: your phone does that check.`,
     doesNotTitle: "What EnergyBe does not do",
     doesNot1: `Does not send anything to the developer`,
     doesNot2: "Does not use advertising, analytics, or crash-reporting SDKs",
@@ -167,7 +167,7 @@ const i18n = {
     thirdParty1: `<strong>Fluvius</strong> (<a href="https://www.fluvius.be">fluvius.be</a>) — to sign in and load your meter data. Governed by <a href="https://www.fluvius.be/nl/privacyverklaring">Fluvius's own privacy policy</a>.`,
     thirdParty2: `<strong>Open-Meteo</strong> (<a href="https://open-meteo.com">open-meteo.com</a>) — for outdoor temperatures next to your gas usage. It receives the name of the town where your meter is, and the coordinates of that town.`,
     deleteTitle: `How long data is kept, and how to delete it`,
-    deleteText: `Your data stays on your phone until you remove it. Open EnergyBe → Profile → <strong>Delete Account &amp; Data</strong> to delete your sign-in details, meter details, saved usage, rates and settings from your phone. Your Fluvius account itself is not changed. If you sign out with Face ID or Touch ID switched on, your sign-in details stay in the Keychain so you can sign in again without your password. Nothing is stored on a server of ours, so there is nothing to delete there.`,
+    deleteText: `Your data stays on your phone until you remove it. Open EnergyBe → Profile → <strong>Delete Account &amp; Data</strong> to delete your sign-in details, meter details, saved usage, rates and settings from your phone. Your Fluvius account itself is not changed. If you sign out on iPhone with Face ID or Touch ID switched on, your sign-in details stay in the Keychain so you can sign in again without your password. Nothing is stored on a server of ours, so there is nothing to delete there.`,
     childrenTitle: "Children",
     childrenText: "EnergyBe is not directed at children under 13 and does not knowingly collect data from them.",
     changesTitle: "Changes to this policy",
@@ -186,12 +186,12 @@ const i18n = {
     subtitle: `Privacybeleid · Laatst bijgewerkt op 30 december 2026`,
     badge: "Geen tracking · Geen advertenties · Geen backend",
     whatIsTitle: "Wat EnergyBe is",
-    whatIsText: `EnergyBe is een gratis, niet-commerciële app voor iPhone en iPad die Belgische huishoudens hun elektriciteits- en gasverbruik van hun digitale meter van Fluvius toont. Het is een persoonlijk project van een onafhankelijke ontwikkelaar, zonder abonnementen of reclame. EnergyBe heeft geen server: uw verbruiksgegevens gaan rechtstreeks van Fluvius naar uw telefoon en blijven daar.`,
+    whatIsText: `EnergyBe is een gratis, niet-commerciële app voor iPhone, iPad en Android die Belgische huishoudens hun elektriciteits- en gasverbruik van hun digitale meter van Fluvius toont. Het is een persoonlijk project van een onafhankelijke ontwikkelaar, zonder abonnementen of reclame. EnergyBe heeft geen server: uw verbruiksgegevens gaan rechtstreeks van Fluvius naar uw telefoon en blijven daar.`,
     dataStoredTitle: "Gegevens opgeslagen op uw toestel",
-    dataItem1: `<strong>Inloggegevens</strong> — uw e-mailadres en wachtwoord van Fluvius worden alleen naar <code>login.fluvius.be</code> verzonden, via een versleutelde verbinding (HTTPS). Beide worden bewaard in de iOS-sleutelhanger, zodat de app opnieuw kan inloggen.`,
-    dataItem2: `<strong>Metergegevens</strong> — EAN-codes, serienummers, type en status van uw meters, en hun adres. Ze dienen om uw verbruik te laden, het weer op te zoeken en u met uw gemeente te vergelijken. Ze worden bewaard in de iOS-sleutelhanger.`,
+    dataItem1: `<strong>Inloggegevens</strong> — uw e-mailadres en wachtwoord van Fluvius worden alleen naar <code>login.fluvius.be</code> verzonden, via een versleutelde verbinding (HTTPS). Op iPhone worden beide bewaard in de iOS-sleutelhanger, zodat de app opnieuw kan inloggen. Op Android wordt uw wachtwoord nooit bewaard: alleen uw e-mailadres en de inlogsleutels van Fluvius, en die sleutels zijn versleuteld met de Android Keystore.`,
+    dataItem2: `<strong>Metergegevens</strong> — EAN-codes, serienummers, type en status van uw meters, en hun adres. Ze dienen om uw verbruik te laden, het weer op te zoeken en u met uw gemeente te vergelijken. Op iPhone worden ze bewaard in de iOS-sleutelhanger, op Android in opslag die alleen EnergyBe kan lezen.`,
     dataItem3: `<strong>Energieverbruik</strong> — de metingen van Fluvius, bewaard zodat de app en de widgets snel openen. Ze worden nergens naartoe verzonden.`,
-    dataItem4: `<strong>Instellingen</strong> — uw energietarieven, meldingen, en Face ID of Touch ID. EnergyBe ziet uw vingerafdruk of gezicht nooit: uw telefoon doet die controle.`,
+    dataItem4: `<strong>Instellingen</strong> — uw energietarieven, meldingen, en Face ID, Touch ID of appvergrendeling. EnergyBe ziet uw vingerafdruk of gezicht nooit: uw telefoon doet die controle.`,
     doesNotTitle: "Wat EnergyBe niet doet",
     doesNot1: `Stuurt niets naar de ontwikkelaar`,
     doesNot2: "Gebruikt geen reclame-, analytics- of crashrapportage-SDK's",
@@ -201,7 +201,7 @@ const i18n = {
     thirdParty1: `<strong>Fluvius</strong> (<a href="https://www.fluvius.be">fluvius.be</a>) — om in te loggen en uw metergegevens te laden. Hiervoor geldt <a href="https://www.fluvius.be/nl/privacyverklaring">het privacybeleid van Fluvius</a>.`,
     thirdParty2: `<strong>Open-Meteo</strong> (<a href="https://open-meteo.com">open-meteo.com</a>) — voor de buitentemperatuur naast uw gasverbruik. Deze dienst ontvangt de naam van de gemeente waar uw meter staat, en de coördinaten van die gemeente.`,
     deleteTitle: `Hoelang gegevens bewaard blijven en hoe u ze verwijdert`,
-    deleteText: `Uw gegevens blijven op uw telefoon tot u ze verwijdert. Open EnergyBe → Profiel → <strong>Account en gegevens verwijderen</strong> om uw inloggegevens, metergegevens, bewaarde verbruik, tarieven en instellingen van uw telefoon te verwijderen. Uw account bij Fluvius zelf verandert niet. Als u uitlogt terwijl Face ID of Touch ID aan staat, blijven uw inloggegevens in de sleutelhanger, zodat u zonder wachtwoord opnieuw kunt inloggen. Er staat niets op een server van ons, dus daar valt niets te verwijderen.`,
+    deleteText: `Uw gegevens blijven op uw telefoon tot u ze verwijdert. Open EnergyBe → Profiel → <strong>Account en gegevens verwijderen</strong> om uw inloggegevens, metergegevens, bewaarde verbruik, tarieven en instellingen van uw telefoon te verwijderen. Uw account bij Fluvius zelf verandert niet. Als u op iPhone uitlogt terwijl Face ID of Touch ID aan staat, blijven uw inloggegevens in de sleutelhanger, zodat u zonder wachtwoord opnieuw kunt inloggen. Er staat niets op een server van ons, dus daar valt niets te verwijderen.`,
     childrenTitle: "Kinderen",
     childrenText: "EnergyBe is niet gericht op kinderen onder de 13 jaar en verzamelt bewust geen gegevens van hen.",
     changesTitle: "Wijzigingen in dit beleid",
@@ -220,12 +220,12 @@ const i18n = {
     subtitle: `Politique de confidentialité · Dernière mise à jour le 30 décembre 2026`,
     badge: "Aucun suivi · Aucune pub · Aucun backend",
     whatIsTitle: "Qu'est-ce qu'EnergyBe",
-    whatIsText: `EnergyBe est une application gratuite et non commerciale pour iPhone et iPad qui montre aux ménages belges leur consommation d'électricité et de gaz depuis leur compteur numérique Fluvius. C'est le projet personnel d'un développeur indépendant, sans abonnement ni publicité. EnergyBe n'a pas de serveur : vos données de consommation passent directement de Fluvius à votre téléphone et y restent.`,
+    whatIsText: `EnergyBe est une application gratuite et non commerciale pour iPhone, iPad et Android qui montre aux ménages belges leur consommation d'électricité et de gaz depuis leur compteur numérique Fluvius. C'est le projet personnel d'un développeur indépendant, sans abonnement ni publicité. EnergyBe n'a pas de serveur : vos données de consommation passent directement de Fluvius à votre téléphone et y restent.`,
     dataStoredTitle: "Données stockées sur votre appareil",
-    dataItem1: `<strong>Identifiants de connexion</strong> — votre adresse e-mail et votre mot de passe Fluvius sont envoyés uniquement à <code>login.fluvius.be</code>, par une connexion chiffrée (HTTPS). Les deux sont conservés dans le trousseau iOS, pour que l'app puisse se reconnecter.`,
-    dataItem2: `<strong>Données des compteurs</strong> — codes EAN, numéros de série, type et statut de vos compteurs, et leur adresse. Elles servent à charger votre consommation, à rechercher la météo et à vous comparer à votre commune. Elles sont conservées dans le trousseau iOS.`,
+    dataItem1: `<strong>Identifiants de connexion</strong> — votre adresse e-mail et votre mot de passe Fluvius sont envoyés uniquement à <code>login.fluvius.be</code>, par une connexion chiffrée (HTTPS). Sur iPhone, les deux sont conservés dans le trousseau iOS, pour que l'app puisse se reconnecter. Sur Android, votre mot de passe n'est jamais conservé : seules votre adresse e-mail et les clés de connexion de Fluvius le sont, et ces clés sont chiffrées avec l'Android Keystore.`,
+    dataItem2: `<strong>Données des compteurs</strong> — codes EAN, numéros de série, type et statut de vos compteurs, et leur adresse. Elles servent à charger votre consommation, à rechercher la météo et à vous comparer à votre commune. Sur iPhone, elles sont conservées dans le trousseau iOS ; sur Android, dans un espace que seule EnergyBe peut lire.`,
     dataItem3: `<strong>Consommation d'énergie</strong> — les relevés de Fluvius, conservés pour que l'app et ses widgets s'ouvrent rapidement. Ils ne sont envoyés nulle part.`,
-    dataItem4: `<strong>Réglages</strong> — vos tarifs d'énergie, les notifications, et Face ID ou Touch ID. EnergyBe ne voit jamais votre empreinte ni votre visage : c'est votre téléphone qui fait cette vérification.`,
+    dataItem4: `<strong>Réglages</strong> — vos tarifs d'énergie, les notifications, et Face ID, Touch ID ou le verrouillage de l'app. EnergyBe ne voit jamais votre empreinte ni votre visage : c'est votre téléphone qui fait cette vérification.`,
     doesNotTitle: "Ce qu'EnergyBe ne fait pas",
     doesNot1: `N'envoie rien au développeur`,
     doesNot2: "N'utilise aucun SDK de publicité, d'analyse ou de rapport de crash",
@@ -235,7 +235,7 @@ const i18n = {
     thirdParty1: `<strong>Fluvius</strong> (<a href="https://www.fluvius.be">fluvius.be</a>) — pour la connexion et le chargement de vos données de compteur. Régi par <a href="https://www.fluvius.be/nl/privacyverklaring">la politique de confidentialité de Fluvius</a>.`,
     thirdParty2: `<strong>Open-Meteo</strong> (<a href="https://open-meteo.com">open-meteo.com</a>) — pour la température extérieure à côté de votre consommation de gaz. Ce service reçoit le nom de la commune où se trouve votre compteur, et les coordonnées de cette commune.`,
     deleteTitle: `Durée de conservation et suppression des données`,
-    deleteText: `Vos données restent sur votre téléphone jusqu'à ce que vous les supprimiez. Ouvrez EnergyBe → Profil → <strong>Supprimer le compte et les données</strong> pour supprimer de votre téléphone vos identifiants, données de compteur, consommation enregistrée, tarifs et réglages. Votre compte Fluvius lui-même ne change pas. Si vous vous déconnectez alors que Face ID ou Touch ID est activé, vos identifiants restent dans le trousseau pour que vous puissiez vous reconnecter sans mot de passe. Rien n'est stocké sur un serveur à nous : il n'y a donc rien à y supprimer.`,
+    deleteText: `Vos données restent sur votre téléphone jusqu'à ce que vous les supprimiez. Ouvrez EnergyBe → Profil → <strong>Supprimer le compte et les données</strong> pour supprimer de votre téléphone vos identifiants, données de compteur, consommation enregistrée, tarifs et réglages. Votre compte Fluvius lui-même ne change pas. Si vous vous déconnectez sur iPhone alors que Face ID ou Touch ID est activé, vos identifiants restent dans le trousseau pour que vous puissiez vous reconnecter sans mot de passe. Rien n'est stocké sur un serveur à nous : il n'y a donc rien à y supprimer.`,
     childrenTitle: "Enfants",
     childrenText: "EnergyBe n'est pas destiné aux enfants de moins de 13 ans et ne collecte pas sciemment de données les concernant.",
     changesTitle: "Modifications de cette politique",
