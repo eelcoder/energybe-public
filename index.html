@@ -8,11 +8,13 @@
   <meta name="keywords" content="Fluvius, Engie, smart meter, elektriciteit, gas, energy management, smart energy, electricity monitoring, solar panels, zonnepanelen, injection, teruglevering">
   <meta property="og:title" content="EnergyBe – Smart energy monitoring for Belgium">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://eelcoder.github.io/energybe-public/images/icon.png">
+  <link rel="icon" type="image/png" href="images/icon.png">
   <meta property="og:url" content="https://eelcoder.github.io/energybe-public/">
   <link rel="canonical" href="https://eelcoder.github.io/energybe-public/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>EnergyBe – Smart energy monitoring for Belgium</title>
-  <meta name="description" content="Track your electricity and gas consumption via your smart meter. Free iPhone app for Belgian households. Forecasts, peak/off-peak analysis, solar panel injection tracking and home screen widget.">
+  <meta name="description" content="Track your electricity and gas consumption via your smart meter. Free iPhone and iPad app for Belgian households. Forecasts, monthly peak, hourly prices, solar panel injection tracking and home screen widget.">
 
   <script type="application/ld+json">
   {
@@ -22,7 +24,7 @@
     "operatingSystem": "iOS",
     "applicationCategory": "UtilitiesApplication",
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
-    "description": "Track your electricity and gas consumption via your Belgian smart meter. Forecasts, peak/off-peak analysis, solar panel injection tracking, neighbourhood benchmark and home screen widget.",
+    "description": "Track your electricity and gas consumption via your Belgian smart meter. Forecasts, monthly peak, hourly prices, solar panel injection tracking, neighbourhood benchmark and home screen widget.",
     "inLanguage": ["nl", "fr", "en"],
     "countriesSupported": "BE",
     "url": "https://eelcoder.github.io/energybe-public/"
@@ -93,15 +95,9 @@
     .hero { text-align: center; padding: 60px 0 80px; }
 
     .app-icon {
-      width: 100px; height: 100px; border-radius: 22px;
-      background: linear-gradient(135deg, #162248, var(--blue) 160%);
-      display: inline-flex; align-items: center; justify-content: center;
-      margin-bottom: 28px;
+      width: 100px; height: 100px; border-radius: 22px; margin-bottom: 28px;
       box-shadow: 0 0 0 1px rgba(255,255,255,.12), 0 20px 60px rgba(43,188,242,.3);
-      animation: float 4s ease-in-out infinite;
     }
-    @keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
-    .app-icon svg { width: 52px; height: 52px; }
 
     .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--blue); margin-bottom: 14px; }
 
@@ -133,43 +129,11 @@
     }
     .btn-ghost:hover { border-color: var(--blue); color: var(--blue); }
 
-    /* MOCKUP */
-    .mockup-wrap { margin: 70px 0; display: flex; justify-content: center; }
-    .mockup {
-      width: min(320px, 80vw);
-      background: linear-gradient(160deg, #162248 0%, #0e1a3a 60%, #0056d6 200%);
-      border-radius: 38px; border: 1px solid rgba(255,255,255,.12); padding: 28px 24px;
-      box-shadow: 0 40px 100px rgba(0,0,0,.5), 0 0 0 1px rgba(43,188,242,.15), 0 0 80px rgba(43,188,242,.12);
-    }
-    .mockup-notch { width: 90px; height: 8px; background: rgba(255,255,255,.08); border-radius: 4px; margin: 0 auto 20px; }
-    .mockup-label { font-size: 9px; letter-spacing: 1.5px; text-transform: uppercase; color: rgba(255,255,255,.35); margin-bottom: 6px; }
-    .mockup-value { font-size: 38px; font-weight: 700; letter-spacing: -.02em; color: #fff; margin-bottom: 4px; }
-    .mockup-unit  { font-size: 12px; color: rgba(255,255,255,.5); margin-bottom: 20px; }
-    .mockup-pills { display: flex; gap: 8px; margin-bottom: 20px; }
-    .mockup-pill  { flex: 1; border-radius: 12px; padding: 10px 12px; font-size: 11px; font-weight: 600; }
-    .pill-elec  { background: rgba(43,188,242,.15); color: var(--blue); }
-    .pill-gas   { background: var(--orange-dim); color: var(--orange); }
-    .pill-solar { background: var(--solar-dim); color: var(--solar); }
-    .mockup-bars { display: flex; align-items: flex-end; gap: 5px; height: 60px; }
-    .bar { flex: 1; border-radius: 4px 4px 0 0; background: rgba(43,188,242,.3); }
-    .bar.hi { background: var(--blue); }
-    .bar.solar { background: var(--solar); opacity: .7; }
-
-    /* Solar injection banner strip */
-    .solar-banner {
-      display: flex; align-items: center; gap: 14px;
-      background: linear-gradient(120deg, rgba(245,166,35,.10) 0%, rgba(22,163,74,.08) 100%);
-      border: 1px solid rgba(245,166,35,.22);
-      border-radius: 14px; padding: 14px 18px; margin-bottom: 20px;
-    }
-    .solar-banner-icon { font-size: 22px; flex-shrink: 0; }
-    .solar-banner-text { font-size: 12px; color: rgba(255,255,255,.65); line-height: 1.5; }
-    .solar-banner-value { font-size: 15px; font-weight: 700; color: var(--solar); }
-    .solar-badge {
-      display: inline-flex; align-items: center; gap: 5px;
-      background: var(--solar-dim); border: 1px solid rgba(245,166,35,.30);
-      border-radius: 100px; padding: 3px 10px; font-size: 11px;
-      font-weight: 700; color: var(--solar); margin-top: 6px;
+    /* SCREEN */
+    .screen-wrap { margin: 70px 0; display: flex; justify-content: center; }
+    .screen {
+      width: min(320px, 80vw); height: auto; padding: 9px; background: #05070d; border-radius: 54px;
+      box-shadow: 0 0 0 2px rgba(255,255,255,.18), 0 40px 100px rgba(0,0,0,.5), 0 0 80px rgba(43,188,242,.12);
     }
 
     /* FEATURES */
@@ -237,11 +201,7 @@
     <!-- HERO -->
     <section class="hero">
 
-      <div class="app-icon fade-up">
-        <svg viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M30 6L14 28h14l-6 18L44 24H30L36 6z" fill="#2BBCF2" stroke="rgba(255,255,255,.3)" stroke-width="1"/>
-        </svg>
-      </div>
+      <img class="app-icon fade-up" src="images/icon.png" alt="" width="100" height="100">
 
       <p class="eyebrow fade-up delay-1">EnergyBe</p>
 
@@ -278,45 +238,9 @@
       </div>
     </section>
 
-    <!-- MOCKUP -->
-    <div class="mockup-wrap fade-up delay-4">
-      <div class="mockup">
-        <div class="mockup-notch"></div>
-        <div class="mockup-label" data-lang="nl">Elektriciteit · Maand</div>
-        <div class="mockup-label" data-lang="fr">Électricité · Mois</div>
-        <div class="mockup-label" data-lang="en">Electricity · Month</div>
-        <div class="mockup-value">287</div>
-        <div class="mockup-unit">kWh</div>
-
-        <!-- Solar injection banner in mockup -->
-        <div class="solar-banner">
-          <div class="solar-banner-icon">☀️</div>
-          <div>
-            <div class="solar-banner-value" data-lang="nl">34 kWh teruggeleverd</div>
-            <div class="solar-banner-value" data-lang="fr">34 kWh injectés</div>
-            <div class="solar-banner-value" data-lang="en">34 kWh injected</div>
-            <div class="solar-banner-text" data-lang="nl">Zonne-energie deze maand</div>
-            <div class="solar-banner-text" data-lang="fr">Énergie solaire ce mois</div>
-            <div class="solar-banner-text" data-lang="en">Solar this month</div>
-          </div>
-        </div>
-
-        <div class="mockup-pills">
-          <div class="mockup-pill pill-elec" data-lang="nl">⚡ Elektriciteit</div>
-          <div class="mockup-pill pill-elec" data-lang="fr">⚡ Électricité</div>
-          <div class="mockup-pill pill-elec" data-lang="en">⚡ Electricity</div>
-          <div class="mockup-pill pill-gas">🔥 Gas</div>
-        </div>
-        <div class="mockup-bars">
-          <div class="bar" style="height:35%"></div>
-          <div class="bar solar" style="height:18%"></div>
-          <div class="bar" style="height:55%"></div>
-          <div class="bar solar" style="height:28%"></div>
-          <div class="bar" style="height:40%"></div>
-          <div class="bar" style="height:70%"></div>
-          <div class="bar hi" style="height:65%"></div>
-        </div>
-      </div>
+    <!-- SCREEN -->
+    <div class="screen-wrap fade-up delay-4">
+      <img class="screen" src="images/home.png" alt="EnergyBe" width="640" height="1391">
     </div>
 
     <!-- FEATURES -->
@@ -363,7 +287,27 @@
           <p data-lang="en">See how much you consume during peak and off-peak hours and shift loads to save money.</p>
         </div>
 
-        <!-- SOLAR INJECTION — new card -->
+        <div class="feature-card">
+          <div class="feature-icon" style="background:rgba(43,188,242,.15);">💶</div>
+          <h3 data-lang="nl">Goedkoopste uren</h3>
+          <h3 data-lang="fr">Heures les moins chères</h3>
+          <h3 data-lang="en">Cheapest hours</h3>
+          <p data-lang="nl">Dynamisch contract? Bekijk de stroomprijs per uur en zie wanneer je het goedkoopst laadt.</p>
+          <p data-lang="fr">Contrat dynamique ? Consultez le prix de l'électricité heure par heure et voyez quand recharger à moindre coût.</p>
+          <p data-lang="en">On a dynamic contract? See the electricity price hour by hour, and when charging is cheapest.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon" style="background:rgba(245,146,10,.12);">📈</div>
+          <h3 data-lang="nl">Maandpiek</h3>
+          <h3 data-lang="fr">Pic mensuel</h3>
+          <h3 data-lang="en">Monthly peak</h3>
+          <p data-lang="nl">Vind je hoogste kwartier van de maand, waarop het capaciteitstarief gebaseerd is, en wat het je ongeveer kost.</p>
+          <p data-lang="fr">Trouvez votre quart d'heure le plus élevé du mois, sur lequel se base le tarif capacitaire, et ce qu'il vous coûte environ.</p>
+          <p data-lang="en">Find your highest quarter-hour of the month, which the capacity tariff is based on, and roughly what it costs you.</p>
+        </div>
+
+        <!-- SOLAR INJECTION -->
         <div class="feature-card solar-card">
           <div class="feature-icon" style="background:var(--solar-dim);">☀️</div>
           <h3 data-lang="nl">Zonnepaneel teruglevering</h3>
@@ -445,17 +389,12 @@
 
       document.querySelectorAll('[data-lang="' + lang + '"]').forEach(el => {
         const tag = el.tagName.toUpperCase();
-        if (el.closest('.mockup-pills')) {
-          el.style.display = 'flex';
-        } else if (tag === 'SPAN') {
+        if (tag === 'SPAN') {
           el.style.display = 'inline';
         } else {
           el.style.display = 'block';
         }
       });
-
-      // Elements with no data-lang: always show
-      document.querySelectorAll('.pill-gas').forEach(el => el.style.display = 'flex');
 
       document.documentElement.lang = lang;
     }

@@ -24,10 +24,10 @@ your smart meter data in a clean, native iOS interface.
 - City and Flanders benchmark comparison via Fluvius open data
 - Cost view using your own tariff rates
 - Home Screen widget
-- Face ID / Touch ID lock
+- Sign in again with Face ID or Touch ID
 - Demo mode — no Fluvius account required to explore
 
-**Requirements:** iPhone running iOS 17 or later. A digital Fluvius smart meter in Flanders.
+**Requirements:** iPhone or iPad running iOS 17 or later. A digital Fluvius smart meter in Flanders.
 
 ---
 
@@ -40,8 +40,9 @@ and include your iOS version, energy type, and which screen or granularity is af
 
 ## Privacy
 
-EnergyBe has no backend server. Your credentials and meter data never leave your device, 
-except for the authenticated requests to `login.fluvius.be` and `mijn.fluvius.be`.  
+EnergyBe has no backend server. Your sign-in details go only to `login.fluvius.be`, and your usage 
+stays on your device. The app uses the name of your town, or sometimes your street, to look up the 
+weather and local averages.  
 Full details in the [Privacy Policy](https://eelcoder.github.io/energybe-public/privacy.html).
 
 ---
